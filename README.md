@@ -1,4 +1,4 @@
-<img width="3816" height="2251" alt="image" src="https://github.com/user-attachments/assets/ec00db58-cfdf-4f96-9c72-6fe4fe5e239c" /># SimpleAi · sii — 爆款漫剧复刻与国内漫剧出海必备神器
+ ># SimpleAi · sii — 爆款漫剧复刻与国内漫剧出海必备神器
 
 > **把国内跑通的爆款漫剧，一键复刻成你的高变现原创与海外大片。**  
 > 专为 **漫剧团队、国内漫剧出海、AI 短剧工作室** 打造的一站式创作工作台：集「爆款漫剧复刻工作室 + 无限节点式 AI 画布 + 全网旗舰大模型聚合算力」于一体，一个人就能跑通从拆片、提资产、换画风、强接戏到多语种配音出海的完整工业化流水线。
@@ -41,6 +41,8 @@
 ---
 
 ## 🧠 SimpleAi 官网支持的全方位大模型矩阵
+<img width="3727" height="2295" alt="image" src="https://github.com/user-attachments/assets/172b30d0-35da-44f0-b4c5-2d7c006a6ac6" />
+
 
 官网 [模型广场](https://ai.simpleai.wang/models) 持续同步全网最新旗舰模型，覆盖 **文本推理、图像生成、视频生成、音频配音、视觉理解** 五大核心场景：
 
